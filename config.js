@@ -15,7 +15,7 @@ window.SITE = {
   /* --- 2b. Affiliate-codes (pagina "Spullen") ---------------
      Leeg laten = links werken gewoon, maar zonder commissie.     */
   affiliate: {
-    amazonTag: "",                     // bijv. "nikitamassel-21" (Amazon PartnerNet)
+    amazonTag: "nikitamasseli-21",                   // bijv. "nikitamassel-21" (Amazon PartnerNet)
     bolSiteId: ""                      // bijv. "1234567" (bol Affiliate Programma)
   },
 
