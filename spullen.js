@@ -12,18 +12,18 @@
 window.SPULLEN = [
   { nl: "Stroom", en: "Power", items: [
     { nl: "Victron Lithium NG 12,8 V 200 Ah", en: "Victron Lithium NG 12.8 V 200 Ah", b: "https://www.bol.com/nl/nl/p/victron-lifepo4-accu-12-8v-200ah-ng-bat512120620/9300000225009049/" },
-    { nl: "Victron MultiPlus-II 12/3000 (omvormer + lader)", en: "Victron MultiPlus-II 12/3000 (inverter + charger)", a: "B098F6SDR5" },
-    { nl: "Victron SmartSolar MPPT 100/50", en: "Victron SmartSolar MPPT 100/50", a: "B073ZJ43L1" },
-    { nl: "Victron Orion XS 12/12-50 (laden tijdens het rijden)", en: "Victron Orion XS 12/12-50 (charging while driving)", a: "B0CWYWQGBF" },
-    { nl: "Victron SmartShunt 500 A (accumonitor)", en: "Victron SmartShunt 500 A (battery monitor)", a: "B0856PHNLX" },
-    { nl: "Victron Smart BatteryProtect 65 A", en: "Victron Smart BatteryProtect 65 A", a: "B07MXG5XZ4" },
-    { nl: "Victron Lynx Distributor", en: "Victron Lynx Distributor", a: "B0CWYX4WSH" },
-    { nl: "Victron Ekrano GX (bedieningsscherm)", en: "Victron Ekrano GX (control screen)", a: "B0C9N42K9Z" },
+    { nl: "Victron MultiPlus-II 12/3000 (omvormer + lader)", en: "Victron MultiPlus-II 12/3000 (inverter + charger)", a: "B098F6SDR5", b: "https://www.bol.com/nl/nl/p/victron-multiplus-ii-12-3000-120-32-230v/9300000039111009/" },
+    { nl: "Victron SmartSolar MPPT 100/50", en: "Victron SmartSolar MPPT 100/50", a: "B073ZJ43L1", b: "https://www.bol.com/nl/nl/p/victron-smartsolar-mppt-100-50/9200000090864642/" },
+    { nl: "Victron Orion XS 12/12-50 (laden tijdens het rijden)", en: "Victron Orion XS 12/12-50 (charging while driving)", a: "B0CWYWQGBF", b: "https://www.bol.com/nl/nl/p/victron-orion-xs-12-12-50a-dc-dc-acculader-ori121217050/9300000230969738/" },
+    { nl: "Victron SmartShunt 500 A (accumonitor)", en: "Victron SmartShunt 500 A (battery monitor)", a: "B0856PHNLX", b: "https://www.bol.com/nl/nl/p/victron-smartshunt-500a-50mv-accumonitor/9300000000270387/" },
+    { nl: "Victron Smart BatteryProtect 65 A", en: "Victron Smart BatteryProtect 65 A", a: "B07MXG5XZ4", b: "https://www.bol.com/nl/nl/p/victron-smart-batteryprotect-12-24v-65a/9200000107261305/" },
+    { nl: "Victron Lynx Distributor", en: "Victron Lynx Distributor", a: "B0CWYX4WSH", b: "https://www.bol.com/nl/nl/p/victron-lynx-distributor-m10/9300000163685143/" },
+    { nl: "Victron Ekrano GX (bedieningsscherm)", en: "Victron Ekrano GX (control screen)", a: "B0C9N42K9Z", b: "https://www.bol.com/nl/nl/p/victron-ekrano-gx/9300000152435137/" },
     { nl: "Victron BlueSolar zonnepaneel 175 W", en: "Victron BlueSolar 175 W solar panel", a: "B081YV8ND2" },
     { nl: "Adapter Type 2 naar Schuko (walstroom via een laadpaal)", en: "Type 2 to Schuko adapter (shore power from an EV charger)", a: "B0CRK6J1L8" }
   ]},
   { nl: "Isolatie", en: "Insulation", items: [
-    { nl: "Armaflex 19 mm zelfklevend", en: "Armaflex 19 mm self-adhesive", a: "B095K6BQK4" },
+    { nl: "Armaflex 19 mm zelfklevend", en: "Armaflex 19 mm self-adhesive", a: "B095K6BQK4", b: "https://www.bol.com/nl/nl/p/armaflex-19mm-plaat-op-rol-zelfklevend/9200000129136025/" },
     { nl: "Armaflex 9 mm (ribben en deuren)", en: "Armaflex 9 mm (ribs and doors)", a: "B0CV1GBR3F" },
     { nl: "Armaflex tape", en: "Armaflex tape", a: "B019AXM6UY" },
     { nl: "Alubutyl dempingsmatten", en: "Alubutyl sound-deadening mats", a: "B071V29WZM" }
@@ -40,22 +40,22 @@ window.SPULLEN = [
   ]},
   { nl: "Warmte & lucht", en: "Heat & air", items: [
     { nl: "Autoterm Air 4D diesel standkachel", en: "Autoterm Air 4D diesel heater", a: "B0855Z4FYL" },
-    { nl: "MaxxFan Deluxe dakventilator", en: "MaxxFan Deluxe roof fan", a: "B002OW5JG2" },
-    { nl: "X-Sense rook- en CO-melder", en: "X-Sense smoke and CO alarm", a: "B0DBHLRTSY" }
+    { nl: "MaxxFan Deluxe dakventilator", en: "MaxxFan Deluxe roof fan", a: "B002OW5JG2", b: "https://www.bol.com/nl/nl/p/maxxfan-deluxe-transparant/9300000025709708/" },
+    { nl: "X-Sense rook- en CO-melder", en: "X-Sense smoke and CO alarm", a: "B0DBHLRTSY", b: "https://www.bol.com/nl/nl/p/x-sense-sc07-w-draadloos-koppelbare-combimelder-rook-en-koolmonoxide-10-jaar-batterij-en-360-sensor-rookmelder-en-koolmonoxidemelder-rook-en-co-melder-koppelbaar/9300000221542119/" }
   ]},
   { nl: "Keuken", en: "Kitchen", items: [
-    { nl: "Dometic NRX 80 compressorkoelkast", en: "Dometic NRX 80 compressor fridge", a: "B0DCKPMR6M" },
+    { nl: "Dometic NRX 80 compressorkoelkast", en: "Dometic NRX 80 compressor fridge", a: "B0DCKPMR6M", b: "https://www.bol.com/nl/nl/p/dometic-nrx0080c-koelkast-compressor-80l-emea/9300000169745423/" },
     { nl: "Spoelbak Ibergrif 55 × 45", en: "Ibergrif sink 55 × 45", a: "B0B6NWNYPD" },
     { nl: "Keukenkraan rvs", en: "Stainless kitchen tap", a: "B08G1MSM5D" },
-    { nl: "Ninja Crispi airfryer", en: "Ninja Crispi air fryer", a: "B0F99K7DS9" },
+    { nl: "Ninja Crispi airfryer", en: "Ninja Crispi air fryer", a: "B0F99K7DS9", b: "https://www.bol.com/nl/nl/p/ninja-crispi-4-in-1-glazen-airfryer-3-8-l-en-2-3-l-airfryen-braden-warmhouden-en-opnieuw-krokant-maken-compact-ontwerp-2-verwijderbare-glazen-schalen-en-deksels-1700-w-beige-fn201eusd2/9300000391160130/" },
     { nl: "Shark PowerDetect draadloze stofzuiger (IP1251EUT)", en: "Shark PowerDetect cordless vacuum (IP1251EUT)", b: "https://www.bol.com/nl/nl/p/shark-powerdetect-draadloze-steelstofzuiger-met-dierenharenborstel-ip1251eut/9300000225439787/", url: "https://www.sharkninja.nl/shark-powerdetect-draadloze-steelstofzuiger-incl.-dierenharenborstel/IP1251EUT.html", shop: "Shark" }
   ]},
   { nl: "Buiten & onderweg", en: "Outside & on the road", items: [
     { nl: "Fabbri fietsendrager (Crafter/Sprinter)", en: "Fabbri bike carrier (Crafter/Sprinter)", a: "B097LXNQTY" }
   ]},
   { nl: "Gereedschap & klussen", en: "Tools & build", items: [
-    { nl: "Bessey lijmklemmen (2× EZM, 2× EZL)", en: "Bessey clamps (2× EZM, 2× EZL)", a: "B085QM2Z6S" },
-    { nl: "Zinkspray", en: "Zinc spray", a: "B08CNJB1C2" }
+    { nl: "Bessey lijmklemmen (2× EZM, 2× EZL)", en: "Bessey clamps (2× EZM, 2× EZL)", a: "B085QM2Z6S", b: "https://www.bol.com/nl/nl/p/bessey-ezm-ezl-set-eenhandsklem-spanbreedte-300-mm-afm-werkbereik-80-mm-4-stuk/9300000025346841/" },
+    { nl: "Zinkspray", en: "Zinc spray", a: "B08CNJB1C2", b: "https://www.bol.com/nl/nl/p/weicon-zink-spray-spuitlak-lak-400ml/9300000011498335/" }
   ]}
 ];
 
