@@ -12,6 +12,13 @@ window.SITE = {
   tiktokHandle: "nikitamasseling",
   moaiUrl: "https://moaithebrand.com?sca_ref=12484037.cF4WWWBnthUSU",
 
+  /* --- 2b. Affiliate-codes (pagina "Spullen") ---------------
+     Leeg laten = links werken gewoon, maar zonder commissie.     */
+  affiliate: {
+    amazonTag: "",                     // bijv. "nikitamassel-21" (Amazon PartnerNet)
+    bolSiteId: ""                      // bijv. "1234567" (bol Affiliate Programma)
+  },
+
   /* --- 3. Foto's: vervang de bestanden in /assets ----------- */
   images: {
     hero: "assets/hero.jpg",           // liggend, min. 2000px breed
