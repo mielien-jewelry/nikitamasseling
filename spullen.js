@@ -21,7 +21,8 @@ window.SPULLEN = [
     { nl: "Victron BlueSolar zonnepaneel 175 W", en: "Victron BlueSolar 175 W solar panel", a: "B081YV8ND2" },
     { nl: "Dakdoorvoer voor zonnepanelen", en: "Roof cable entry for solar panels", a: "B01AT6G08A" },
     { nl: "Hoofdschakelaar accu", en: "Battery main switch", a: "B0DQ84XXCJ" },
-    { nl: "Zekeringblok 12 V (12 groepen)", en: "12 V fuse block (12 ways)", a: "B07GYMM22H" }
+    { nl: "Zekeringblok 12 V (12 groepen)", en: "12 V fuse block (12 ways)", a: "B07GYMM22H" },
+    { nl: "Adapter Type 2 naar Schuko (walstroom via een laadpaal)", en: "Type 2 to Schuko adapter (shore power from an EV charger)", a: "B0CRK6J1L8" }
   ]},
   { nl: "Isolatie", en: "Insulation", items: [
     { nl: "Armaflex 19 mm zelfklevend", en: "Armaflex 19 mm self-adhesive", a: "B095K6BQK4" },
