@@ -20,9 +20,6 @@ window.SPULLEN = [
     { nl: "Victron Lynx Distributor", en: "Victron Lynx Distributor", a: "B0CWYX4WSH" },
     { nl: "Victron Ekrano GX (bedieningsscherm)", en: "Victron Ekrano GX (control screen)", a: "B0C9N42K9Z" },
     { nl: "Victron BlueSolar zonnepaneel 175 W", en: "Victron BlueSolar 175 W solar panel", a: "B081YV8ND2" },
-    { nl: "Dakdoorvoer voor zonnepanelen", en: "Roof cable entry for solar panels", a: "B01AT6G08A" },
-    { nl: "Hoofdschakelaar accu", en: "Battery main switch", a: "B0DQ84XXCJ" },
-    { nl: "Zekeringblok 12 V (12 groepen)", en: "12 V fuse block (12 ways)", a: "B07GYMM22H" },
     { nl: "Adapter Type 2 naar Schuko (walstroom via een laadpaal)", en: "Type 2 to Schuko adapter (shore power from an EV charger)", a: "B0CRK6J1L8" }
   ]},
   { nl: "Isolatie", en: "Insulation", items: [
@@ -38,10 +35,8 @@ window.SPULLEN = [
     { nl: "Pundmann 9 L boiler (12/230 V)", en: "Pundmann 9 L boiler (12/230 V)", url: "https://www.obelink.nl/pundmann-9l-12-230v-200-500w-combi-boiler-633569.html", shop: "Obelink" },
     { nl: "Separett Tiny scheidingstoilet", en: "Separett Tiny separating toilet", url: "https://www.obelink.nl/separett-tiny-scheidingstoilet-met-urineslang-7393553118999.html", shop: "Obelink" },
     { nl: "Thermostatisch mengventiel", en: "Thermostatic mixing valve", a: "B09SHVJZCH" },
-    { nl: "Watervulpunt met slot", en: "Lockable water filler", a: "B0937JL6F9" },
     { nl: "Elektrische kogelkraan (afvoer)", en: "Electric ball valve (drain)", a: "B08LGK8KLM" },
-    { nl: "Hansgrohe Crometta doucheset", en: "Hansgrohe Crometta shower set", a: "B01MG2VDI8" },
-    { nl: "Douche-rolgordijn 60 × 240 cm", en: "Shower roller blind 60 × 240 cm", a: "B08TPT6Y7H" }
+    { nl: "Hansgrohe Crometta doucheset", en: "Hansgrohe Crometta shower set", a: "B01MG2VDI8" }
   ]},
   { nl: "Warmte & lucht", en: "Heat & air", items: [
     { nl: "Autoterm Air 4D diesel standkachel", en: "Autoterm Air 4D diesel heater", a: "B0855Z4FYL" },
@@ -59,7 +54,6 @@ window.SPULLEN = [
   ]},
   { nl: "Gereedschap & klussen", en: "Tools & build", items: [
     { nl: "Bessey lijmklemmen (2× EZM, 2× EZL)", en: "Bessey clamps (2× EZM, 2× EZL)", a: "B085QM2Z6S" },
-    { nl: "Pocket-hole mal", en: "Pocket-hole jig", a: "B07R8BWF15" },
     { nl: "Zinkspray", en: "Zinc spray", a: "B08CNJB1C2" }
   ]}
 ];
