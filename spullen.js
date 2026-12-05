@@ -1,5 +1,5 @@
 /* ============================================================
-   SPULLEN — alles wat we in de bus gebruikten.
+   SPULLEN — alles wat ik in de bus gebruik.
    Product toevoegen: kopieer een regel binnen een groep.
      a:   Amazon-productcode (ASIN, staat in de link na /dp/)
      as:  zoekwoorden op Amazon.nl (als er geen vaste productcode is)
