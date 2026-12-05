@@ -51,6 +51,7 @@ window.SPULLEN = [
   ]},
   { nl: "Verder in de bus", en: "Also in the van", items: [
     { nl: "DJI Mini 5 Pro drone (Fly More Combo)", en: "DJI Mini 5 Pro drone (Fly More Combo)", a: "B0F6W94FL4", b: "https://www.bol.com/nl/nl/p/dji-mini-5-pro-fly-more-combo-rc151-remote-controller/9300000267654123/" },
+    { nl: "DJI Osmo Action 5 Pro actiecamera", en: "DJI Osmo Action 5 Pro action camera", a: "B0D1YH4B2R", b: "https://www.bol.com/nl/nl/p/dji-osmo-action-5-pro-standard-combo-waterproof-camera-with-1-1-3-sensor-4k-120fps-video-subject-tracking-stabilization-two-oled-touch-screens-action-camera-4k-ideal-for-sports-vlog/9300000304631622/" },
     { nl: "Shark PowerDetect draadloze stofzuiger (IP1251EUT)", en: "Shark PowerDetect cordless vacuum (IP1251EUT)", b: "https://www.bol.com/nl/nl/p/shark-powerdetect-draadloze-steelstofzuiger-met-dierenharenborstel-ip1251eut/9300000225439787/", url: "https://www.sharkninja.nl/shark-powerdetect-draadloze-steelstofzuiger-incl.-dierenharenborstel/IP1251EUT.html", shop: "Shark" },
     { nl: "Fabbri fietsendrager (Crafter/Sprinter)", en: "Fabbri bike carrier (Crafter/Sprinter)", a: "B097LXNQTY" }
   ]}
