@@ -4,7 +4,7 @@
    ============================================================ */
 window.SITE = {
   /* --- 1. PLACEHOLDERS: vul deze in ------------------------- */
-  email: "nikitamasseling@gmail.com",                     // bijv. "hallo@nikitamasseling.com"
+  email: "contact@nikitamasseling.com",                     // bijv. "hallo@nikitamasseling.com"
   kofiUrl: "KOFI_URL",                 // bijv. "https://ko-fi.com/nikitamasseling"
   instagramHandle: "nikitamasseling",    // zonder @, bijv. "nikitamasseling"
 
