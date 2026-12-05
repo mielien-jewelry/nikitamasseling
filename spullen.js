@@ -4,7 +4,8 @@
    Product toevoegen: kopieer een regel binnen een groep.
      a:   Amazon-productcode (ASIN, staat in de link na /dp/)
      b:   volledige bol-productlink (https://www.bol.com/nl/nl/p/...)
-     url: andere winkel (plak hier de affiliate-link van het netwerk)
+     url: andere winkel + shop: naam. Obelink-links worden vervangen door
+          TradeTracker-links zodra Obelink haar goedkeurt.
    Je Amazon- en bol-code vul je één keer in, in config.js.
    Gecontroleerd op 5 dec 2026: elke link opent een product dat te koop is.
    ============================================================ */
@@ -33,6 +34,9 @@ window.SPULLEN = [
   { nl: "Water & douche", en: "Water & shower", items: [
     { nl: "Shurflo Trail King 10 waterpomp", en: "Shurflo Trail King 10 water pump", a: "B00NU5IRSO" },
     { nl: "Fiamma A20 expansievat", en: "Fiamma A20 expansion tank", a: "B0013DVW3C" },
+    { nl: "Alb Filter PRO waterfilter", en: "Alb Filter PRO water filter", url: "https://www.obelink.nl/alb-filter-pro-camper-waterfilter-roestvrij-staal-716115.html", shop: "Obelink" },
+    { nl: "Pundmann 9 L boiler (12/230 V)", en: "Pundmann 9 L boiler (12/230 V)", url: "https://www.obelink.nl/pundmann-9l-12-230v-200-500w-combi-boiler-633569.html", shop: "Obelink" },
+    { nl: "Separett Tiny scheidingstoilet", en: "Separett Tiny separating toilet", url: "https://www.obelink.nl/separett-tiny-scheidingstoilet-met-urineslang-7393553118999.html", shop: "Obelink" },
     { nl: "Thermostatisch mengventiel", en: "Thermostatic mixing valve", a: "B09SHVJZCH" },
     { nl: "Watervulpunt met slot", en: "Lockable water filler", a: "B0937JL6F9" },
     { nl: "Elektrische kogelkraan (afvoer)", en: "Electric ball valve (drain)", a: "B08LGK8KLM" },
