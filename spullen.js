@@ -47,14 +47,12 @@ window.SPULLEN = [
     { nl: "Dometic NRX 80 compressorkoelkast", en: "Dometic NRX 80 compressor fridge", a: "B0DCKPMR6M", b: "https://www.bol.com/nl/nl/p/dometic-nrx0080c-koelkast-compressor-80l-emea/9300000169745423/" },
     { nl: "Spoelbak Ibergrif 55 × 45", en: "Ibergrif sink 55 × 45", a: "B0B6NWNYPD" },
     { nl: "Keukenkraan rvs", en: "Stainless kitchen tap", a: "B08G1MSM5D" },
-    { nl: "Ninja Crispi airfryer", en: "Ninja Crispi air fryer", a: "B0F99K7DS9", b: "https://www.bol.com/nl/nl/p/ninja-crispi-4-in-1-glazen-airfryer-3-8-l-en-2-3-l-airfryen-braden-warmhouden-en-opnieuw-krokant-maken-compact-ontwerp-2-verwijderbare-glazen-schalen-en-deksels-1700-w-beige-fn201eusd2/9300000391160130/" },
-    { nl: "Shark PowerDetect draadloze stofzuiger (IP1251EUT)", en: "Shark PowerDetect cordless vacuum (IP1251EUT)", b: "https://www.bol.com/nl/nl/p/shark-powerdetect-draadloze-steelstofzuiger-met-dierenharenborstel-ip1251eut/9300000225439787/", url: "https://www.sharkninja.nl/shark-powerdetect-draadloze-steelstofzuiger-incl.-dierenharenborstel/IP1251EUT.html", shop: "Shark" }
+    { nl: "Ninja Crispi airfryer", en: "Ninja Crispi air fryer", a: "B0F99K7DS9", b: "https://www.bol.com/nl/nl/p/ninja-crispi-4-in-1-glazen-airfryer-3-8-l-en-2-3-l-airfryen-braden-warmhouden-en-opnieuw-krokant-maken-compact-ontwerp-2-verwijderbare-glazen-schalen-en-deksels-1700-w-beige-fn201eusd2/9300000391160130/" }
   ]},
-  { nl: "Buiten & onderweg", en: "Outside & on the road", items: [
+  { nl: "Verder in de bus", en: "Also in the van", items: [
+    { nl: "DJI Mini 5 Pro drone (Fly More Combo)", en: "DJI Mini 5 Pro drone (Fly More Combo)", a: "B0F6W94FL4", b: "https://www.bol.com/nl/nl/p/dji-mini-5-pro-fly-more-combo-rc151-remote-controller/9300000267654123/" },
+    { nl: "Shark PowerDetect draadloze stofzuiger (IP1251EUT)", en: "Shark PowerDetect cordless vacuum (IP1251EUT)", b: "https://www.bol.com/nl/nl/p/shark-powerdetect-draadloze-steelstofzuiger-met-dierenharenborstel-ip1251eut/9300000225439787/", url: "https://www.sharkninja.nl/shark-powerdetect-draadloze-steelstofzuiger-incl.-dierenharenborstel/IP1251EUT.html", shop: "Shark" },
     { nl: "Fabbri fietsendrager (Crafter/Sprinter)", en: "Fabbri bike carrier (Crafter/Sprinter)", a: "B097LXNQTY" }
-  ]},
-  { nl: "Filmen", en: "Filming", items: [
-    { nl: "DJI Mini 5 Pro drone (Fly More Combo)", en: "DJI Mini 5 Pro drone (Fly More Combo)", a: "B0F6W94FL4", b: "https://www.bol.com/nl/nl/p/dji-mini-5-pro-fly-more-combo-rc151-remote-controller/9300000267654123/" }
   ]}
 ];
 
