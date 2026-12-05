@@ -1,25 +1,27 @@
 /* ============================================================
    SPULLEN — alles wat ik in de bus gebruik.
+   Alleen echte productpagina's, geen zoekresultaten.
    Product toevoegen: kopieer een regel binnen een groep.
      a:   Amazon-productcode (ASIN, staat in de link na /dp/)
-     as:  zoekwoorden op Amazon.nl (als er geen vaste productcode is)
-     b:   zoekwoorden op bol
+     b:   volledige bol-productlink (https://www.bol.com/nl/nl/p/...)
      url: andere winkel (plak hier de affiliate-link van het netwerk)
    Je Amazon- en bol-code vul je één keer in, in config.js.
+   Gecontroleerd op 5 dec 2026: elke link opent een product dat te koop is.
    ============================================================ */
 window.SPULLEN = [
   { nl: "Stroom", en: "Power", items: [
-    { nl: "Victron lithium-accu 12,8 V 200 Ah", en: "Victron lithium battery 12.8 V 200 Ah", as: "Victron Lithium 12,8V 200Ah NG" },
-    { nl: "Victron MultiPlus-II 12/3000 (omvormer + lader)", en: "Victron MultiPlus-II 12/3000 (inverter + charger)", as: "Victron MultiPlus-II 12/3000/120-32" },
+    { nl: "Victron Lithium NG 12,8 V 200 Ah", en: "Victron Lithium NG 12.8 V 200 Ah", b: "https://www.bol.com/nl/nl/p/victron-lifepo4-accu-12-8v-200ah-ng-bat512120620/9300000225009049/" },
+    { nl: "Victron MultiPlus-II 12/3000 (omvormer + lader)", en: "Victron MultiPlus-II 12/3000 (inverter + charger)", a: "B098F6SDR5" },
     { nl: "Victron SmartSolar MPPT 100/50", en: "Victron SmartSolar MPPT 100/50", a: "B073ZJ43L1" },
     { nl: "Victron Orion XS 12/12-50 (laden tijdens het rijden)", en: "Victron Orion XS 12/12-50 (charging while driving)", a: "B0CWYWQGBF" },
-    { nl: "Victron SmartShunt 500 A (accumonitor)", en: "Victron SmartShunt 500 A (battery monitor)", as: "Victron SmartShunt 500A" },
-    { nl: "Victron Lynx Distributor", en: "Victron Lynx Distributor", as: "Victron Lynx Distributor M10" },
-    { nl: "Victron Ekrano GX (bedieningsscherm)", en: "Victron Ekrano GX (control screen)", as: "Victron Ekrano GX" },
-    { nl: "Victron BlueSolar zonnepanelen (3 stuks)", en: "Victron BlueSolar solar panels (3 of them)", as: "Victron BlueSolar 175W mono" },
+    { nl: "Victron SmartShunt 500 A (accumonitor)", en: "Victron SmartShunt 500 A (battery monitor)", a: "B0856PHNLX" },
+    { nl: "Victron Smart BatteryProtect 65 A", en: "Victron Smart BatteryProtect 65 A", a: "B07MXG5XZ4" },
+    { nl: "Victron Lynx Distributor", en: "Victron Lynx Distributor", a: "B0CWYX4WSH" },
+    { nl: "Victron Ekrano GX (bedieningsscherm)", en: "Victron Ekrano GX (control screen)", a: "B0C9N42K9Z" },
+    { nl: "Victron BlueSolar zonnepaneel 175 W", en: "Victron BlueSolar 175 W solar panel", a: "B081YV8ND2" },
     { nl: "Dakdoorvoer voor zonnepanelen", en: "Roof cable entry for solar panels", a: "B01AT6G08A" },
     { nl: "Hoofdschakelaar accu", en: "Battery main switch", a: "B0DQ84XXCJ" },
-    { nl: "Zekeringblok 12 V", en: "12 V fuse block", a: "B001P6FTHC" }
+    { nl: "Zekeringblok 12 V (12 groepen)", en: "12 V fuse block (12 ways)", a: "B07GYMM22H" }
   ]},
   { nl: "Isolatie", en: "Insulation", items: [
     { nl: "Armaflex 19 mm zelfklevend", en: "Armaflex 19 mm self-adhesive", a: "B095K6BQK4" },
@@ -28,37 +30,31 @@ window.SPULLEN = [
     { nl: "Alubutyl dempingsmatten", en: "Alubutyl sound-deadening mats", a: "B071V29WZM" }
   ]},
   { nl: "Water & douche", en: "Water & shower", items: [
-    { nl: "Shurflo Trail King waterpomp", en: "Shurflo Trail King water pump", as: "Shurflo Trail King 10,6 liter" },
-    { nl: "Pundmann Therm boiler 9 L", en: "Pundmann Therm 9 L boiler", as: "Pundmann Therm boiler 9L" },
+    { nl: "Shurflo Trail King 10 waterpomp", en: "Shurflo Trail King 10 water pump", a: "B00NU5IRSO" },
+    { nl: "Fiamma A20 expansievat", en: "Fiamma A20 expansion tank", a: "B0013DVW3C" },
     { nl: "Thermostatisch mengventiel", en: "Thermostatic mixing valve", a: "B09SHVJZCH" },
     { nl: "Watervulpunt met slot", en: "Lockable water filler", a: "B0937JL6F9" },
-    { nl: "Tankverwarming 12 V", en: "12 V tank heating pads", a: "B0FQ4X91YS" },
-    { nl: "Grijswatertank 84 L", en: "84 L grey water tank", a: "B0183IXFXY" },
     { nl: "Elektrische kogelkraan (afvoer)", en: "Electric ball valve (drain)", a: "B08LGK8KLM" },
-    { nl: "Hansgrohe Crometta doucheset", en: "Hansgrohe Crometta shower set", as: "Hansgrohe Crometta doucheset stang" },
-    { nl: "Douche-rolgordijn", en: "Shower roller blind", a: "B08TX522KJ" },
-    { nl: "Separett Tiny scheidingstoilet", en: "Separett Tiny separating toilet", b: "Separett Tiny" }
+    { nl: "Hansgrohe Crometta doucheset", en: "Hansgrohe Crometta shower set", a: "B01MG2VDI8" },
+    { nl: "Douche-rolgordijn 60 × 240 cm", en: "Shower roller blind 60 × 240 cm", a: "B08TPT6Y7H" }
   ]},
-  { nl: "Warmte & veiligheid", en: "Heat & safety", items: [
-    { nl: "Autoterm Air 4D diesel standkachel", en: "Autoterm Air 4D diesel heater", as: "Autoterm Air 4D" },
-    { nl: "X-Sense CO-melder", en: "X-Sense CO alarm", as: "X-Sense CO melder" }
+  { nl: "Warmte & lucht", en: "Heat & air", items: [
+    { nl: "Autoterm Air 4D diesel standkachel", en: "Autoterm Air 4D diesel heater", a: "B0855Z4FYL" },
+    { nl: "MaxxFan Deluxe dakventilator", en: "MaxxFan Deluxe roof fan", a: "B002OW5JG2" },
+    { nl: "X-Sense rook- en CO-melder", en: "X-Sense smoke and CO alarm", a: "B0DBHLRTSY" }
   ]},
   { nl: "Keuken", en: "Kitchen", items: [
-    { nl: "Dometic NRX 80 compressorkoelkast", en: "Dometic NRX 80 compressor fridge", as: "Dometic NRX 80" },
-    { nl: "Steba inbouw-inductieplaat", en: "Steba built-in induction hob", a: "B005JD60V6" },
+    { nl: "Dometic NRX 80 compressorkoelkast", en: "Dometic NRX 80 compressor fridge", a: "B0DCKPMR6M" },
     { nl: "Spoelbak Ibergrif 55 × 45", en: "Ibergrif sink 55 × 45", a: "B0B6NWNYPD" },
     { nl: "Keukenkraan rvs", en: "Stainless kitchen tap", a: "B08G1MSM5D" },
-    { nl: "Ninja Crispi airfryer", en: "Ninja Crispi air fryer", as: "Ninja Crispi airfryer" }
+    { nl: "Ninja Crispi airfryer", en: "Ninja Crispi air fryer", a: "B0F99K7DS9" }
   ]},
   { nl: "Buiten & onderweg", en: "Outside & on the road", items: [
-    { nl: "Fabbri fietsendrager (Crafter/Sprinter)", en: "Fabbri bike carrier (Crafter/Sprinter)", a: "B097LXNQTY" },
-    { nl: "Jumpstarter powerpack", en: "Jump starter power pack", as: "jumpstarter powerbank auto 12V" }
+    { nl: "Fabbri fietsendrager (Crafter/Sprinter)", en: "Fabbri bike carrier (Crafter/Sprinter)", a: "B097LXNQTY" }
   ]},
   { nl: "Gereedschap & klussen", en: "Tools & build", items: [
-    { nl: "Makita geleiderail 1,5 m", en: "Makita guide rail 1.5 m", as: "Makita geleiderail 1500mm" },
-    { nl: "Bessey lijmklemmen", en: "Bessey clamps", as: "Bessey EZM EZL set" },
+    { nl: "Bessey lijmklemmen (2× EZM, 2× EZL)", en: "Bessey clamps (2× EZM, 2× EZL)", a: "B085QM2Z6S" },
     { nl: "Pocket-hole mal", en: "Pocket-hole jig", a: "B07R8BWF15" },
-    { nl: "Sikaflex 552 (kit voor ramen en dak)", en: "Sikaflex 552 (sealant for windows and roof)", as: "Sikaflex 552" },
     { nl: "Zinkspray", en: "Zinc spray", a: "B08CNJB1C2" }
   ]}
 ];
@@ -72,10 +68,9 @@ window.SPULLEN = [
 
   function link(p) {
     if (p.a) return { href: "https://www.amazon.nl/dp/" + p.a + (tag ? "?" + tag : ""), shop: "Amazon" };
-    if (p.as) return { href: "https://www.amazon.nl/s?k=" + enc(p.as) + (tag ? "&" + tag : ""), shop: "Amazon" };
     if (p.b) {
-      var u = "https://www.bol.com/nl/nl/s/?searchtext=" + enc(p.b);
-      if (A.bolSiteId) u = "https://partner.bol.com/click/click?p=2&t=url&s=" + enc(A.bolSiteId) + "&f=TXL&url=" + enc(u) + "&name=" + enc(p.nl);
+      var u = p.b;
+      if (A.bolSiteId) u = "https://partner.bol.com/click/click?p=2&t=url&s=" + enc(A.bolSiteId) + "&f=TXL&url=" + enc(p.b) + "&name=" + enc(p.nl);
       return { href: u, shop: "bol" };
     }
     return { href: p.url, shop: p.shop || "" };
