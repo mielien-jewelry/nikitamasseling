@@ -47,7 +47,8 @@ window.SPULLEN = [
     { nl: "Dometic NRX 80 compressorkoelkast", en: "Dometic NRX 80 compressor fridge", a: "B0DCKPMR6M" },
     { nl: "Spoelbak Ibergrif 55 × 45", en: "Ibergrif sink 55 × 45", a: "B0B6NWNYPD" },
     { nl: "Keukenkraan rvs", en: "Stainless kitchen tap", a: "B08G1MSM5D" },
-    { nl: "Ninja Crispi airfryer", en: "Ninja Crispi air fryer", a: "B0F99K7DS9" }
+    { nl: "Ninja Crispi airfryer", en: "Ninja Crispi air fryer", a: "B0F99K7DS9" },
+    { nl: "Shark PowerDetect draadloze stofzuiger (IP1251EUT)", en: "Shark PowerDetect cordless vacuum (IP1251EUT)", b: "https://www.bol.com/nl/nl/p/shark-powerdetect-draadloze-steelstofzuiger-met-dierenharenborstel-ip1251eut/9300000225439787/" }
   ]},
   { nl: "Buiten & onderweg", en: "Outside & on the road", items: [
     { nl: "Fabbri fietsendrager (Crafter/Sprinter)", en: "Fabbri bike carrier (Crafter/Sprinter)", a: "B097LXNQTY" }
