@@ -22,11 +22,10 @@ window.SPULLEN = [
     { nl: "Victron BlueSolar zonnepaneel 175 W", en: "Victron BlueSolar 175 W solar panel", a: "B081YV8ND2" },
     { nl: "Adapter Type 2 naar Schuko (walstroom via een laadpaal)", en: "Type 2 to Schuko adapter (shore power from an EV charger)", a: "B0CRK6J1L8" }
   ]},
-  { nl: "Isolatie", en: "Insulation", items: [
-    { nl: "Armaflex 19 mm zelfklevend", en: "Armaflex 19 mm self-adhesive", a: "B095K6BQK4", b: "https://www.bol.com/nl/nl/p/armaflex-19mm-plaat-op-rol-zelfklevend/9200000129136025/" },
-    { nl: "Armaflex 9 mm (ribben en deuren)", en: "Armaflex 9 mm (ribs and doors)", a: "B0CV1GBR3F" },
-    { nl: "Armaflex tape", en: "Armaflex tape", a: "B019AXM6UY" },
-    { nl: "Alubutyl dempingsmatten", en: "Alubutyl sound-deadening mats", a: "B071V29WZM" }
+  { nl: "Elektronica", en: "Electronics", items: [
+    { nl: "DJI Mini 5 Pro drone (Fly More Combo)", en: "DJI Mini 5 Pro drone (Fly More Combo)", a: "B0F6W94FL4", b: "https://www.bol.com/nl/nl/p/dji-mini-5-pro-fly-more-combo-rc151-remote-controller/9300000267654123/" },
+    { nl: "DJI Osmo Action 5 Pro actiecamera", en: "DJI Osmo Action 5 Pro action camera", a: "B0D1YH4B2R", b: "https://www.bol.com/nl/nl/p/dji-osmo-action-5-pro-standard-combo-waterproof-camera-with-1-1-3-sensor-4k-120fps-video-subject-tracking-stabilization-two-oled-touch-screens-action-camera-4k-ideal-for-sports-vlog/9300000304631622/" },
+    { nl: "Shark PowerDetect draadloze stofzuiger (IP1251EUT)", en: "Shark PowerDetect cordless vacuum (IP1251EUT)", b: "https://www.bol.com/nl/nl/p/shark-powerdetect-draadloze-steelstofzuiger-met-dierenharenborstel-ip1251eut/9300000225439787/", url: "https://www.sharkninja.nl/shark-powerdetect-draadloze-steelstofzuiger-incl.-dierenharenborstel/IP1251EUT.html", shop: "Shark" }
   ]},
   { nl: "Water & douche", en: "Water & shower", items: [
     { nl: "Shurflo Trail King 10 waterpomp", en: "Shurflo Trail King 10 water pump", a: "B00NU5IRSO" },
@@ -49,10 +48,11 @@ window.SPULLEN = [
     { nl: "Keukenkraan rvs", en: "Stainless kitchen tap", a: "B08G1MSM5D" },
     { nl: "Ninja Crispi airfryer", en: "Ninja Crispi air fryer", a: "B0F99K7DS9", b: "https://www.bol.com/nl/nl/p/ninja-crispi-4-in-1-glazen-airfryer-3-8-l-en-2-3-l-airfryen-braden-warmhouden-en-opnieuw-krokant-maken-compact-ontwerp-2-verwijderbare-glazen-schalen-en-deksels-1700-w-beige-fn201eusd2/9300000391160130/" }
   ]},
-  { nl: "Elektronica", en: "Electronics", items: [
-    { nl: "DJI Mini 5 Pro drone (Fly More Combo)", en: "DJI Mini 5 Pro drone (Fly More Combo)", a: "B0F6W94FL4", b: "https://www.bol.com/nl/nl/p/dji-mini-5-pro-fly-more-combo-rc151-remote-controller/9300000267654123/" },
-    { nl: "DJI Osmo Action 5 Pro actiecamera", en: "DJI Osmo Action 5 Pro action camera", a: "B0D1YH4B2R", b: "https://www.bol.com/nl/nl/p/dji-osmo-action-5-pro-standard-combo-waterproof-camera-with-1-1-3-sensor-4k-120fps-video-subject-tracking-stabilization-two-oled-touch-screens-action-camera-4k-ideal-for-sports-vlog/9300000304631622/" },
-    { nl: "Shark PowerDetect draadloze stofzuiger (IP1251EUT)", en: "Shark PowerDetect cordless vacuum (IP1251EUT)", b: "https://www.bol.com/nl/nl/p/shark-powerdetect-draadloze-steelstofzuiger-met-dierenharenborstel-ip1251eut/9300000225439787/", url: "https://www.sharkninja.nl/shark-powerdetect-draadloze-steelstofzuiger-incl.-dierenharenborstel/IP1251EUT.html", shop: "Shark" }
+  { nl: "Isolatie", en: "Insulation", items: [
+    { nl: "Armaflex 19 mm zelfklevend", en: "Armaflex 19 mm self-adhesive", a: "B095K6BQK4", b: "https://www.bol.com/nl/nl/p/armaflex-19mm-plaat-op-rol-zelfklevend/9200000129136025/" },
+    { nl: "Armaflex 9 mm (ribben en deuren)", en: "Armaflex 9 mm (ribs and doors)", a: "B0CV1GBR3F" },
+    { nl: "Armaflex tape", en: "Armaflex tape", a: "B019AXM6UY" },
+    { nl: "Alubutyl dempingsmatten", en: "Alubutyl sound-deadening mats", a: "B071V29WZM" }
   ]},
   { nl: "Overig", en: "Other", items: [
     { nl: "Fabbri fietsendrager (Crafter/Sprinter)", en: "Fabbri bike carrier (Crafter/Sprinter)", a: "B097LXNQTY" }
