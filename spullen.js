@@ -55,10 +55,6 @@ window.SPULLEN = [
   ]},
   { nl: "Filmen", en: "Filming", items: [
     { nl: "DJI Mini 5 Pro drone (Fly More Combo)", en: "DJI Mini 5 Pro drone (Fly More Combo)", a: "B0F6W94FL4", b: "https://www.bol.com/nl/nl/p/dji-mini-5-pro-fly-more-combo-rc151-remote-controller/9300000267654123/" }
-  ]},
-  { nl: "Gereedschap & klussen", en: "Tools & build", items: [
-    { nl: "Bessey lijmklemmen (2× EZM, 2× EZL)", en: "Bessey clamps (2× EZM, 2× EZL)", a: "B085QM2Z6S", b: "https://www.bol.com/nl/nl/p/bessey-ezm-ezl-set-eenhandsklem-spanbreedte-300-mm-afm-werkbereik-80-mm-4-stuk/9300000025346841/" },
-    { nl: "Zinkspray", en: "Zinc spray", a: "B08CNJB1C2", b: "https://www.bol.com/nl/nl/p/weicon-zink-spray-spuitlak-lak-400ml/9300000011498335/" }
   ]}
 ];
 
