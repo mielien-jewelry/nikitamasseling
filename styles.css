@@ -281,9 +281,10 @@ html[lang="nl"] [lang="en"], html[lang="en"] [lang="nl"] { display: none !import
 .gear__title { font-size: clamp(2.4rem, 7vw, 4.2rem); }
 .gear__disclosure { margin-top: 18px; max-width: 62ch; }
 .gear-grid { display: grid; gap: 18px; grid-template-columns: repeat(auto-fill, minmax(min(100%, 340px), 1fr)); align-items: start; }
-.gear li { padding: 0; }
-.gear li a { display: flex; justify-content: space-between; gap: 14px; padding: 12px 0; text-decoration: none; line-height: 1.35; }
-.gear li:first-child a { padding-top: 0; }
-.gear li a:hover .gear__name { text-decoration: underline; text-underline-offset: 3px; }
-.gear__shop { flex: none; font-size: .82rem; font-weight: 600; color: var(--sunset-ink); white-space: nowrap; }
+.gear li { display: flex; justify-content: space-between; align-items: baseline; gap: 14px; padding: 12px 0; line-height: 1.35; }
+.gear li:first-child { padding-top: 0; }
+.gear__shops { flex: none; display: flex; gap: 12px; }
+.gear__shop { font-size: .82rem; font-weight: 600; color: var(--sunset-ink); white-space: nowrap; text-decoration: none; }
+.gear__name { text-decoration: none; }
+.gear__name:hover, .gear__shop:hover { text-decoration: underline; text-underline-offset: 3px; }
 .build__more { margin-top: clamp(28px, 4vw, 44px) !important; text-align: center; }

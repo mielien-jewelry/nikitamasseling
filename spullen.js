@@ -4,7 +4,7 @@
    Product toevoegen: kopieer een regel binnen een groep.
      a:   Amazon-productcode (ASIN, staat in de link na /dp/)
      b:   volledige bol-productlink (https://www.bol.com/nl/nl/p/...)
-     url: andere winkel + shop: naam. Obelink-links worden vervangen door
+     url: andere winkel + shop: naam (mag naast a of b: dan twee knoppen). Obelink-links worden vervangen door
           TradeTracker-links zodra Obelink haar goedkeurt.
    Je Amazon- en bol-code vul je één keer in, in config.js.
    Gecontroleerd op 5 dec 2026: elke link opent een product dat te koop is.
@@ -48,7 +48,7 @@ window.SPULLEN = [
     { nl: "Spoelbak Ibergrif 55 × 45", en: "Ibergrif sink 55 × 45", a: "B0B6NWNYPD" },
     { nl: "Keukenkraan rvs", en: "Stainless kitchen tap", a: "B08G1MSM5D" },
     { nl: "Ninja Crispi airfryer", en: "Ninja Crispi air fryer", a: "B0F99K7DS9" },
-    { nl: "Shark PowerDetect draadloze stofzuiger (IP1251EUT)", en: "Shark PowerDetect cordless vacuum (IP1251EUT)", b: "https://www.bol.com/nl/nl/p/shark-powerdetect-draadloze-steelstofzuiger-met-dierenharenborstel-ip1251eut/9300000225439787/" }
+    { nl: "Shark PowerDetect draadloze stofzuiger (IP1251EUT)", en: "Shark PowerDetect cordless vacuum (IP1251EUT)", b: "https://www.bol.com/nl/nl/p/shark-powerdetect-draadloze-steelstofzuiger-met-dierenharenborstel-ip1251eut/9300000225439787/", url: "https://www.sharkninja.nl/shark-powerdetect-draadloze-steelstofzuiger-incl.-dierenharenborstel/IP1251EUT.html", shop: "Shark" }
   ]},
   { nl: "Buiten & onderweg", en: "Outside & on the road", items: [
     { nl: "Fabbri fietsendrager (Crafter/Sprinter)", en: "Fabbri bike carrier (Crafter/Sprinter)", a: "B097LXNQTY" }
@@ -66,14 +66,12 @@ window.SPULLEN = [
   var esc = function (t) { return String(t).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); };
   var tag = A.amazonTag ? "tag=" + enc(A.amazonTag) : "";
 
-  function link(p) {
-    if (p.a) return { href: "https://www.amazon.nl/dp/" + p.a + (tag ? "?" + tag : ""), shop: "Amazon" };
-    if (p.b) {
-      var u = p.b;
-      if (A.bolSiteId) u = "https://partner.bol.com/click/click?p=2&t=url&s=" + enc(A.bolSiteId) + "&f=TXL&url=" + enc(p.b) + "&name=" + enc(p.nl);
-      return { href: u, shop: "bol" };
-    }
-    return { href: p.url, shop: p.shop || "" };
+  function links(p) {
+    var out = [];
+    if (p.a) out.push({ href: "https://www.amazon.nl/dp/" + p.a + (tag ? "?" + tag : ""), shop: "Amazon" });
+    if (p.b) out.push({ href: A.bolSiteId ? "https://partner.bol.com/click/click?p=2&t=url&s=" + enc(A.bolSiteId) + "&f=TXL&url=" + enc(p.b) + "&name=" + enc(p.nl) : p.b, shop: "bol" });
+    if (p.url) out.push({ href: p.url, shop: p.shop || "" });
+    return out;
   }
 
   var list = doc.getElementById("spullen-list");
@@ -82,12 +80,15 @@ window.SPULLEN = [
     box.className = "card gear reveal";
     var html = '<h3><span lang="nl">' + esc(g.nl) + '</span><span lang="en">' + esc(g.en) + '</span></h3><ul>';
     g.items.forEach(function (p) {
-      var l = link(p);
-      html += '<li><a href="' + esc(l.href) + '" target="_blank" rel="sponsored noopener">' +
-        '<span class="gear__name"><span lang="nl">' + esc(p.nl) + '</span><span lang="en">' + esc(p.en) + '</span></span>' +
-        '<span class="gear__shop">' + esc(l.shop) + ' <span aria-hidden="true">↗</span></span></a></li>';
+      var ls = links(p);
+      html += '<li><a class="gear__name" href="' + esc(ls[0].href) + '" target="_blank" rel="sponsored noopener"><span lang="nl">' + esc(p.nl) + '</span><span lang="en">' + esc(p.en) + '</span></a><span class="gear__shops">';
+      ls.forEach(function (l) {
+        html += '<a class="gear__shop" href="' + esc(l.href) + '" target="_blank" rel="sponsored noopener">' + esc(l.shop) + ' <span aria-hidden="true">↗</span></a>';
+      });
+      html += '</span></li>';
     });
-    box.innerHTML = html + "</ul>";
+    html += "</ul>";
+    box.innerHTML = html;
     list.appendChild(box);
   });
 
