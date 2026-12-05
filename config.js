@@ -16,7 +16,7 @@ window.SITE = {
      Leeg laten = links werken gewoon, maar zonder commissie.     */
   affiliate: {
     amazonTag: "nikitamasseli-21",                   // bijv. "nikitamassel-21" (Amazon PartnerNet)
-    bolSiteId: ""                      // bijv. "1234567" (bol Affiliate Programma)
+    bolSiteId: "1567756"                    // bijv. "1234567" (bol Affiliate Programma)
   },
 
   /* --- 3. Foto's: vervang de bestanden in /assets ----------- */
