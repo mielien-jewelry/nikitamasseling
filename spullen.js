@@ -19,7 +19,7 @@ window.SPULLEN = [
     { nl: "Victron Smart BatteryProtect 65 A", en: "Victron Smart BatteryProtect 65 A", a: "B07MXG5XZ4", b: "https://www.bol.com/nl/nl/p/victron-smart-batteryprotect-12-24v-65a/9200000107261305/" },
     { nl: "Victron Lynx Distributor", en: "Victron Lynx Distributor", a: "B0CWYX4WSH", b: "https://www.bol.com/nl/nl/p/victron-lynx-distributor-m10/9300000163685143/" },
     { nl: "Victron Ekrano GX (bedieningsscherm)", en: "Victron Ekrano GX (control screen)", a: "B0C9N42K9Z", b: "https://www.bol.com/nl/nl/p/victron-ekrano-gx/9300000152435137/" },
-    { nl: "Victron BlueSolar zonnepaneel 175 W", en: "Victron BlueSolar 175 W solar panel", a: "B081YV8ND2" },
+    { nl: "Victron BlueSolar zonnepaneel 185 W (3 stuks)", en: "Victron BlueSolar 185 W solar panel (3 of them)", url: "https://ab-marineservice.com/en/product/solar-panel-185w-12v-mono-1485x668x30mm-series-4a/", shop: "AB Marine" },
     { nl: "Adapter Type 2 naar Schuko (walstroom via een laadpaal)", en: "Type 2 to Schuko adapter (shore power from an EV charger)", a: "B0CRK6J1L8" }
   ]},
   { nl: "Elektronica", en: "Electronics", items: [
