@@ -64,7 +64,7 @@
         both({ nl: "Open in TikTok", en: "Open in TikTok" }) + ' ↗</a>';
     el.querySelector("button").addEventListener("click", function () {
       var f = doc.createElement("iframe");
-      f.src = "https://www.tiktok.com/player/v1/" + v.id + "?autoplay=1&music_info=1&description=1&rel=0";
+      f.src = "https://www.tiktok.com/player/v1/" + v.id + "?autoplay=1&music_info=1&description=0&rel=0";
       f.title = v[root.lang] || v.nl;
       f.allow = "autoplay; encrypted-media; fullscreen; picture-in-picture";
       f.allowFullscreen = true;

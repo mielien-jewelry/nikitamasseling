@@ -31,24 +31,24 @@ window.SITE = {
 
   /* --- 5. Statistieken voor de mediakit --------------------- */
   stats: {
-    date:      { nl: "26 nov 2026", en: "26 Nov 2026" },
-    followers: { nl: "4.232",       en: "4,232" },
-    likes:     { nl: "33,7K",       en: "33.7K" },
-    igFollowers: { nl: "5,7K",      en: "5.7K" },
-    topViews:  { nl: "281K",        en: "281K" }
+    date:        { nl: "10 dec 2026", en: "10 Dec 2026" },
+    igViews:     { nl: "1,85M",       en: "1.85M" },   // Instagram Insights, laatste 90 dagen
+    igFollowers: { nl: "6.724",       en: "6,724" },
+    followers:   { nl: "5.061",       en: "5,061" },   // TikTok
+    ttViews:     { nl: "502K",        en: "502K" }     // TikTok Analytics, 30 sep t/m 8 dec 2026
   },
 
   /* --- 6. TikTok-video's ------------------------------------
      Video toevoegen: kopieer een regel en plak het nummer uit de
      TikTok-link (…/video/DIT_NUMMER) bij id.                    */
   videos: [
-    { id: "7696551344705899809", views: { nl: "196K",  en: "196K"  },
+    { id: "7696551344705899809", views: { nl: "204K",  en: "204K"  },
       nl: "Een dagje met klusjes",            en: "A day of van chores" },
-    { id: "7699129890343243040", views: { nl: "54K",   en: "54K"   },
+    { id: "7699129890343243040", views: { nl: "76,5K", en: "76.5K" },
       nl: "Kusthike naar een verborgen baai", en: "Coastal hike to a hidden bay" },
-    { id: "7703204911265205536", views: { nl: "12,6K", en: "12.6K" },
+    { id: "7703204911265205536", views: { nl: "16,3K", en: "16.3K" },
       nl: "Walstroom testen",                 en: "Testing shore power" },
-    { id: "7699842492828486944", views: { nl: "12K",   en: "12K"   },
+    { id: "7699842492828486944", views: { nl: "12,9K", en: "12.9K" },
       nl: "Regenachtige vanlife-dag",         en: "A rainy vanlife day" }
   ],
 

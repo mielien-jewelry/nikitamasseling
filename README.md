@@ -28,8 +28,12 @@ In `assets/` (zelfde bestandsnaam houden, dan hoef je niets anders te doen):
 Nakijken in `index.html`:
 
 - Het "Over mij"-verhaal: klopt elk detail?
-- De doelgroep in de mediakit: vul aan met echte cijfers uit TikTok Analytics (leeftijd, land, man/vrouw). Merken vragen daarom.
 - `og:image` moet een volledige URL zijn zodra je domein vaststaat, bijv. `https://nikitamasseling.com/assets/og.jpg`.
+
+## Mediakit en UGC-portfolio
+
+- `ugc.html` is de UGC-pagina op de site. Tarieven staan niet op de site.
+- De mediakit, de UGC-tarieven en de PDF's staan in de privé-repo `nikitamasseling-kit`. Zet ze nooit in deze repo: deze is openbaar.
 
 ## Video toevoegen
 
